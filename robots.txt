@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://subzero0626.github.io/sitemap.xml
